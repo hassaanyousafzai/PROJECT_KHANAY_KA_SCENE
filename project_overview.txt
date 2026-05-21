@@ -1,0 +1,56 @@
+========================================================================
+                     PROJECT KHANAY KA SCENE
+           "Homemade food, sorted." - Built with Antigravity
+========================================================================
+
+--- 1. PROJECT SUMMARY ---
+KHANAY KA SCENE is an AI-First Agentic Service Orchestrator designed to 
+bridge the discovery gap in the informal Pakistani home-cooked food 
+economy. Traditional food delivery platforms focus strictly on large, 
+commercial restaurants, neglecting thousands of talented home chefs and 
+family kitchens (tiffin services) operating from their homes. At the 
+same time, hostelites, students, and office workers seek clean, 
+affordable, organic homemade food but have no centralized way to find it.
+
+This project implements an autonomous multi-agent pipeline that accepts 
+natural Roman Urdu, English, or spoken voice requests, structures 
+customer intents, executes real-time geographical matchmaking, ranks 
+home chefs with a specialized scoring matrix, dispatches tailored Urdu 
+offers directly to interactive chef inboxes, manages real-time 
+cascading backups, and tracks delivery with a ticking countdown.
+
+--- 2. CORE PROBLEM SOLVED ---
+- Discovery: Informally operated home kitchens cannot afford high commissions, 
+  marketing, or standard listing integrations.
+- Communication: Many home chefs are non-technical or communicate in 
+  traditional Roman Urdu, making strict dropdown search filters useless.
+- Coordination: When a customer orders and the chef rejects due to capacity, 
+  manual re-routing takes hours. KHANAY KA SCENE automates re-routing 
+  and backups in under 2 seconds.
+
+--- 3. KEY ARCHITECTURAL PILLARS ---
+- Immersive AI Request Desk: Ditch form inputs. Users speak or type in their 
+  natural Roman Urdu voice (e.g., "Aaj raat Gulberg mein chicken biryani chahiye").
+- Groq AI Core Engine: Extremely low-latency inference using:
+  * Whisper Large v3 Turbo (Voice Transcription)
+  * Llama 3.3 70B Versatile (Primary Reasoning & Intent Parsing)
+  * Llama 3.1 8B Instant (Logistics Validation & Fallbacks)
+- Multi-Agent Orchestrator: An E2E pipeline showing the reasoning trace across 
+  5 distinct agent layers in the Flutter app.
+- In-App Provider Simconfirmations: Replaces complex paid WhatsApp/Twilio 
+  APIs with high-fidelity on-device simulated chef inboxes.
+- Dynamic Auto-Cascading Backup: If the top-scoring chef declines (NAHI), 
+  the AI automatically re-routes the order to the backup chef instantly.
+- Synchronized Delivery Countdown: Live ticking 5-minute timer synchronized 
+  between the Home Screen and detailed Order page, automatically firing 
+  database updates to mark the booking "completed" upon hitting 00:00.
+- Glowing Fast-Forward Action: A hackathon-exclusive feature to skip the 
+  timer down to 5 seconds to instantly verify E2E DB changes.
+
+--- 4. THE TECH STACK ---
+- Core UI/UX: Flutter (Dart) — Custom dark-neon HSL glassmorphism
+- Server Engine: FastAPI (Python 3.11)
+- AI Reasoner: Groq API
+- Database: Supabase (PostgreSQL)
+- Development Pair: Antigravity Agentic AI (Google DeepMind)
+========================================================================
